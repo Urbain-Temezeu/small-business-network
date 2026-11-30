@@ -85,3 +85,28 @@ TTL = 128: same VLAN, no router.
 The first replies can time out because of ARP. This is normal.
 
 ![Management](screenshots/11-ping-management.png)
+
+## Skills Demonstrated
+
+- VLAN creation and access ports
+- 802.1Q trunking and native VLAN
+- Inter-VLAN routing (router-on-a-stick)
+- DHCP server on a Cisco router
+- DNS and HTTP services
+- Switch management IP (SVI) and default gateway
+- Basic device security (passwords, encryption, banner)
+- Network testing and troubleshooting (ping, show commands, TTL, ARP, native VLAN mismatch)
+
+## Future Improvements
+
+- Replace Telnet with SSH
+- Port security on access ports
+- Shut down unused ports and move them to an unused VLAN
+- Use a dedicated native VLAN (for example VLAN 999)
+- Access Control Lists (ACLs) between VLANs
+
+## Author
+
+**[Urbain Temezeu]**
+Cisco Certified Network Technician | Preparing CCNA
+[LinkedIn](https://linkedin.com/in/urbain-tegoumtsop-6a8352375)
