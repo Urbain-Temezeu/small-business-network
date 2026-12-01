@@ -86,6 +86,11 @@ The first replies can time out because of ARP. This is normal.
 
 ![Management](screenshots/11-ping-management.png)
 
+**8. Remote access (Telnet)** – From PC-seller_2 to S1 (192.168.99.2).
+The banner is shown and passwords are required.
+
+![Telnet](screenshots/12-telnet-management.png)
+
 ## Skills Demonstrated
 
 - VLAN creation and access ports
@@ -104,6 +109,7 @@ The first replies can time out because of ARP. This is normal.
 - Shut down unused ports and move them to an unused VLAN
 - Use a dedicated native VLAN (for example VLAN 999)
 - Access Control Lists (ACLs) between VLANs
+- Allow remote access only from the Admin VLAN (ACL on VTY lines)
 
 ## Author
 
