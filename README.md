@@ -111,6 +111,10 @@ The banner is shown and passwords are required.
 - Access Control Lists (ACLs) between VLANs
 - Allow remote access only from the Admin VLAN (ACL on VTY lines)
 
+## Projects
+
+1. [Small Business Network](https://github.com/Urbain-Temezeu/small-business-network)
+
 ## Author
 
 **[Urbain Temezeu]**
